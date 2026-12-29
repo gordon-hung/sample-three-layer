@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-three-layer-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-three-layer**.
 
 ## Read the README first
 
@@ -15,20 +15,20 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-three-layer-sample`
-- Solution: `GHLearning.ThreeLayerSample.sln`
+- GitHub: `gordon-hung/sample-three-layer`
+- Solution: `SampleThreeLayer.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleThreeLayer.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.ThreeLayerSample.ApiService/GHLearning.ThreeLayerSample.ApiService.csproj` (web)
-  - `src/GHLearning.ThreeLayerSample.Core/GHLearning.ThreeLayerSample.Core.csproj` (library/app)
-  - `src/GHLearning.ThreeLayerSample.Migrations/GHLearning.ThreeLayerSample.Migrations.csproj` (library/app)
-  - `src/GHLearning.ThreeLayerSample.Repository/GHLearning.ThreeLayerSample.Repository.csproj` (library/app)
-  - `src/GHLearning.ThreeLayerSample.Service/GHLearning.ThreeLayerSample.Service.csproj` (library/app)
-  - `test/GHLearning.ThreeLayerSample.ApiServiceTest/GHLearning.ThreeLayerSample.ApiServiceTest.csproj` (tests)
-  - `test/GHLearning.ThreeLayerSample.MigrationsTest/GHLearning.ThreeLayerSample.MigrationsTest.csproj` (tests)
-  - `test/GHLearning.ThreeLayerSample.RepositoryTest/GHLearning.ThreeLayerSample.RepositoryTest.csproj` (tests)
-  - `test/GHLearning.ThreeLayerSample.ServiceTest/GHLearning.ThreeLayerSample.ServiceTest.csproj` (tests)
+  - `src/SampleThreeLayer.ApiService/SampleThreeLayer.ApiService.csproj` (web)
+  - `src/SampleThreeLayer.Core/SampleThreeLayer.Core.csproj` (library/app)
+  - `src/SampleThreeLayer.Migrations/SampleThreeLayer.Migrations.csproj` (library/app)
+  - `src/SampleThreeLayer.Repository/SampleThreeLayer.Repository.csproj` (library/app)
+  - `src/SampleThreeLayer.Service/SampleThreeLayer.Service.csproj` (library/app)
+  - `test/SampleThreeLayer.ApiServiceTest/SampleThreeLayer.ApiServiceTest.csproj` (tests)
+  - `test/SampleThreeLayer.MigrationsTest/SampleThreeLayer.MigrationsTest.csproj` (tests)
+  - `test/SampleThreeLayer.RepositoryTest/SampleThreeLayer.RepositoryTest.csproj` (tests)
+  - `test/SampleThreeLayer.ServiceTest/SampleThreeLayer.ServiceTest.csproj` (tests)
 
 ## Build and test
 

@@ -1,6 +1,0 @@
-@GHLearning.ThreeLayerSample.ApiService_HostAddress = http://localhost:5039
-
-GET {{GHLearning.ThreeLayerSample.ApiService_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

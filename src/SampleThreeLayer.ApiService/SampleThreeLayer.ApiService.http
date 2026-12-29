@@ -1,0 +1,6 @@
+@SampleThreeLayer.ApiService_HostAddress = http://localhost:5039
+
+GET {{SampleThreeLayer.ApiService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
