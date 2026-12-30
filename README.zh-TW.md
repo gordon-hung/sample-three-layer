@@ -1,6 +1,6 @@
 # sample-three-layer
 
-[![.NET](https://github.com/gordon-hung/sample-three-layer/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-three-layer/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/sample-three-layer/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-three-layer)
+[![.NET](https://github.com/gordon-hung/sample-three-layer/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-three-layer/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-three-layer) [![codecov](https://codecov.io/github/gordon-hung/sample-three-layer/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-three-layer)
 
 [English](README.md) | **繁體中文**
 
