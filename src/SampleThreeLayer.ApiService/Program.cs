@@ -94,4 +94,4 @@ if (app.Configuration["SeedUserPassword"] is { Length: > 0 } password)
 	}
 }
 
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
