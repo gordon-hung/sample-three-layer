@@ -1,6 +1,6 @@
 # sample-three-layer
 
-[![.NET](https://github.com/gordon-hung/sample-three-layer/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-three-layer/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-three-layer) [![codecov](https://codecov.io/github/gordon-hung/sample-three-layer/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-three-layer)
+[![.NET](https://github.com/gordon-hung/sample-three-layer/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-three-layer/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-three-layer) [![codecov](https://codecov.io/github/gordon-hung/sample-three-layer/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-three-layer) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-three-layer&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-three-layer)
 
 [English](README.md) | **繁體中文**
 
