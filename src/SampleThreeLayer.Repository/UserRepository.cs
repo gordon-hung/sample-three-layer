@@ -14,7 +14,7 @@ internal class UserRepository(
 		var userId = await userIdGenerator.NewIdAsync(cancellationToken).ConfigureAwait(false);
 		var account = source.Account.ToLower();
 
-		if (await sampleContext.Users.AnyAsync(user => user.Account == account).ConfigureAwait(false))
+		if (await sampleContext.Users.AnyAsync(user => user.Account == account, cancellationToken).ConfigureAwait(false))
 		{
 			throw new DbUpdateException();
 		}
@@ -76,7 +76,7 @@ internal class UserRepository(
 				user.Id,
 				user.Account,
 				user.Password,
-				(Core.Enums.UserStatus?)(user.UserStatus?.Status ?? (byte)Core.Enums.UserStatus.Disable) ?? Core.Enums.UserStatus.Disable,
+				(Core.Enums.UserStatus)(user.UserStatus?.Status ?? (byte)Core.Enums.UserStatus.Disable),
 				user.UserInfo?.NickName ?? user.Account);
 	}
 
